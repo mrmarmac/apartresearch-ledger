@@ -56,8 +56,9 @@
   "url": "https://research.meta.ai/static/meta-superintelligence-scaling-framework"
  },
  "openai-pf-page": {
-  "fails": 7,
-  "last_error": "HTTP 403",
+  "fails": 0,
+  "links": [],
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "url": "https://openai.com/safety/preparedness"
  },
  "openai-pf-v2": {
