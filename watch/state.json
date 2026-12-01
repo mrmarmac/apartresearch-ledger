@@ -78,15 +78,9 @@
  "xai-safety-page": {
   "fails": 0,
   "links": [
-   "https://data.x.ai/2025-08-20-grok-4-model-card.pdf",
-   "https://data.x.ai/2025-08-26-grok-code-fast-1-model-card.pdf",
-   "https://data.x.ai/2025-09-19-grok-4-fast-model-card.pdf",
-   "https://media.x.ai/v1/website/4p5-5184fdf9.pdf",
-   "https://media.x.ai/v1/website/card-4p6-4cd2dc57.pdf",
-   "https://media.x.ai/v1/website/card4p7-3a96f40b.pdf",
    "https://media.x.ai/v1/website/xai-frontier-artificial-intelligence-framework-30-june-2026-f1f0c916.pdf"
   ],
-  "sha256": "754db8598b7f0c4c06ac85a30651d1ebee064b38adb38802cbbe3edb0f70cb5b",
+  "sha256": "59f2e3b68314882f1b5baa368c90b7d2bb000a2c1b3258d91b185e833d00e9ad",
   "url": "https://x.ai/safety"
  }
 }
